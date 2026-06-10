@@ -1,0 +1,51 @@
+COMO SUBIR ESTE REPOSITÓRIO PARA O GITHUB
+==========================================
+
+PRÉ-REQUISITOS
+--------------
+- Git instalado (https://git-scm.com/downloads)
+- Conta no GitHub (https://github.com)
+- Autenticação configurada (token ou GitHub CLI)
+
+PASSOS
+------
+
+1. Abra o terminal na pasta do projeto:
+   cd "C:\Users\MEVAM MAUA\Desktop\MEUS PROJETOS\plugin word\firebase"
+
+2. Inicialize o Git:
+   git init
+
+3. Adicione todos os arquivos:
+   git add .
+
+4. Faça o primeiro commit:
+   git commit -m "feat: template Android Studio Cloud para Firebase Studio"
+
+5. Crie um repositório no GitHub:
+   - Acesse https://github.com/new
+   - Nome: android-studio-cloud-template (ou outro nome)
+   - Deixe como público ou privado
+   - NÃO marque "Initialize this repository with a README" (já temos)
+   - Clique em "Create repository"
+
+6. Conecte o repositório local ao GitHub:
+   git remote add origin https://github.com/SEU_USUARIO/android-studio-cloud-template.git
+
+   (Substitua SEU_USUARIO pelo seu nome de usuário do GitHub)
+
+7. Envie os arquivos:
+   git branch -M main
+   git push -u origin main
+
+PRONTO! O repositório está no GitHub.
+
+COMO USAR NO FIREBASE STUDIO
+-----------------------------
+1. Acesse https://studio.firebase.google.com
+2. Clique em "Create workspace" → "Import from Git"
+3. Cole a URL: https://github.com/SEU_USUARIO/android-studio-cloud-template
+4. Aguarde o build (Nix + download do Android Studio)
+
+Ou crie um link direto (botão "Open in Firebase Studio"):
+https://studio.firebase.google.com/new?template=https://github.com/SEU_USUARIO/android-studio-cloud-template

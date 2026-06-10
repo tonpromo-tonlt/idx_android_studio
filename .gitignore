@@ -1,0 +1,10 @@
+.idx/dev.local.nix
+.vscode/
+*.log
+local.properties
+*.iml
+.gradle/
+build/
+.cxx/
+*.apk
+*.aab
